@@ -22,3 +22,7 @@ python scripts/hyperparameters.py
 
 Once the optimal hyperparameters have been found, model can be trained using the
 notebook [entrainement_modeles_concepts.ipynb](entrainement_modeles_concepts.ipynb).
+
+## Model
+
+The working model delivered by Joffrey can be found in the [drive](https://drive.google.com/file/d/1TdP8FUJ4I-333YtXmDI9OULN5Ao6Q9n6/view)
