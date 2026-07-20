@@ -1,0 +1,10 @@
+spacy 
+pandas 
+datasets 
+openpyxl 
+setfit 
+click 
+matplotlib 
+'transformers<5'
+optuna
+jupyterlab
